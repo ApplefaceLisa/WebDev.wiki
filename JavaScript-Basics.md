@@ -1,7 +1,8 @@
 # String Methods
 > All string methods return a new string. They don't modify the original string.
+> Formally said: Strings are immutable: Strings cannot be changed, only replaced.
 
-Formally said: Strings are immutable: Strings cannot be changed, only replaced.
+[Complete String Reference](http://www.w3schools.com/jsref/jsref_obj_string.asp)
 
 ## String Length
 The length property returns the length of a string:
@@ -71,7 +72,7 @@ If you omit the second parameter, the method will slice out the rest of the stri
 var res = str.slice(7);   //  "Banana, Kiwi"
 var res = str.slice(-4);  //  "Kiwi"
 
-**Negative positions do not work in Internet Explorer 8 and earlier.**
+> Negative positions do not work in Internet Explorer 8 and earlier.
 
 ### The substring() Method
 substring() is similar to slice().
@@ -166,7 +167,7 @@ You might have seen code like this, accessing a string as an array:
     var str = "HELLO WORLD";
     str[0];                   // returns H
 
-This is unsafe and unpredictable:
+This is **unsafe** and **unpredictable**:
 
 * It does not work in all browsers (not in IE5, IE6, IE7)
 * It makes strings look like arrays (but they are not)
@@ -196,11 +197,8 @@ If the separator is "", the returned array will be an array of single characters
     var txt = "Hello";       // String
     txt.split("");           // Split in characters, ['H','e','l','l','o']
 
-[Complete String Reference](http://www.w3schools.com/jsref/jsref_obj_string.asp)
-
-
 
 
 ***
 # Credit
-Thanks for W3School.
+Thanks for [W3School](http://www.w3schools.com/js/js_string_methods.asp).
