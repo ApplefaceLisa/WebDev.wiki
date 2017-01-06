@@ -1,5 +1,6 @@
 # String Methods
 > All string methods return a new string. They don't modify the original string.
+
 Formally said: Strings are immutable: Strings cannot be changed, only replaced.
 
 ## String Length
@@ -10,12 +11,14 @@ The length property returns the length of a string:
 
 ## Finding a String in a String
 * indexOf()
+
 The indexOf() method returns the index of (the position of) the first occurrence of a specified text in a string:
 
     var str = "Please locate where 'locate' occurs!";
     var pos = str.indexOf("locate");   // 7
 
 * lastIndexOf()
+
 The lastIndexOf() method returns the index of the last occurrence of a specified text in a string:
 
     var str = "Please locate where 'locate' occurs!";
@@ -30,6 +33,7 @@ The search() method searches a string for a specified value and returns the posi
     var pos = str.search("locate");  // 7
 
 **Did You Notice?**
+
 The two methods, indexOf() and search(), are equal.
 
 They accept the same arguments (parameters), and they return the same value.
@@ -138,3 +142,65 @@ The concat() method can be used instead of the plus operator. These two lines do
     var text = "Hello" + " " + "World!";
     var text = "Hello".concat(" ", "World!");
 
+## Extracting String Characters
+There are 2 safe methods for extracting string characters:
+
+* charAt(position)
+* charCodeAt(position)
+
+### The charAt() Method
+The charAt() method returns the character at a specified index (position) in a string:
+
+    var str = "HELLO WORLD";
+    str.charAt(0);            // returns "H"
+
+### The charCodeAt() Method
+The charCodeAt() method returns the unicode of the character at a specified index in a string:
+
+    var str = "HELLO WORLD";
+    str.charCodeAt(0);         // returns 72
+
+### Accessing a String as an Array is Unsafe
+You might have seen code like this, accessing a string as an array:
+
+    var str = "HELLO WORLD";
+    str[0];                   // returns H
+
+This is unsafe and unpredictable:
+
+* It does not work in all browsers (not in IE5, IE6, IE7)
+* It makes strings look like arrays (but they are not)
+* str[0] = "H" does not give an error (but does not work)
+
+If you want to read a string as an array, convert it to an array first.
+
+## Converting a String to an Array
+A string can be converted to an array with the split() method:
+
+    var txt = "a,b,c,d,e";    // String
+    var arr = txt.split(","); // Split on commas, arr = ['a','b','c','d','e'].
+    txt.split(" ");           // Split on spaces
+    txt.split("|");           // Split on pipe
+
+If the separator is omitted, the returned array will contain the whole string in index [0]:
+
+    var txt = "a,b,c,d,e";
+    var arr = txt.split();
+    console.log(arr[0]);  // "a,b,c,d,e"
+
+If the separator is "", the returned array will be an array of single characters:
+
+    var txt = "a,b,c,d,e";
+    var arr = txt.split("");  // arr = ['a',',','b',',','c',',','d',',','e']
+
+    var txt = "Hello";       // String
+    txt.split("");           // Split in characters, ['H','e','l','l','o']
+
+[Complete String Reference](http://www.w3schools.com/jsref/jsref_obj_string.asp)
+
+
+
+
+***
+# Credit
+Thanks for W3School.
