@@ -253,10 +253,11 @@ You can use the global JavaScript function isNaN() to find out if a value is a n
 If you use NaN in a mathematical operation, the result will also be NaN.
 
 # Number Methods
-toString()
-toExponential()
-toFixed()
-
+* toString()
+* toExponential()
+* toFixed()
+* toPrecision()
+* valueOf()
 
 ## toString()
 returns a number as a string.
@@ -386,9 +387,8 @@ Using myNumber.MAX_VALUE, where myNumber is a variable, expression, or value, wi
     var x = 6;
     var y = x.MAX_VALUE;    // y becomes undefined
 
-# [JavaScript Number Reference](http://www.w3schools.com/jsref/jsref_obj_number.asp)
+### [JavaScript Number Reference](http://www.w3schools.com/jsref/jsref_obj_number.asp)
 
-***
 
 
 
