@@ -1,5 +1,6 @@
 # String Methods
 > All string methods return a new string. They don't modify the original string.
+
 > Formally said: Strings are immutable: Strings cannot be changed, only replaced.
 
 [Complete String Reference](http://www.w3schools.com/jsref/jsref_obj_string.asp)
