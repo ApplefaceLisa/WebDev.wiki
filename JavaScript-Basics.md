@@ -528,6 +528,8 @@ Future reserved keywords are not allowed in strict mode. These are:
 * Initialize Variables.
 * Never Declare Number, String, or Boolean Objects. Declaring these types as objects, slows down execution speed, and produces nasty side effects.
 * Don't Use new Object(),
+in other words:
+
 1.   Use {} instead of new Object()
 1.   Use "" instead of new String()
 1.   Use 0 instead of new Number()
@@ -535,6 +537,7 @@ Future reserved keywords are not allowed in strict mode. These are:
 1.   Use [] instead of new Array()
 1.   Use /()/ instead of new RegExp()
 1.   Use function (){} instead of new Function()
+
 * Beware of Automatic Type Conversions.
 * Use === Comparison.
 * Use Parameter Defaults.
