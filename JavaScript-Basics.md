@@ -424,6 +424,126 @@ Using myNumber.MAX_VALUE, where myNumber is a variable, expression, or value, wi
 * reverse() : reverses the sequence of elements in an array. eg.: ["Banana", "Orange", "Apple", "Mango"].reverse() -> ["Mango", "Apple", "Orange", "Banana"].
 
 
+# Booleans
+## Truthy and Falsey
+[reference](http://james.padolsey.com/javascript/truthy-falsey/)
+* Truthy: Something which evaluates to TRUE.
+* Falsey: Something which evaluates to FALSE.
+
+It’s mostly logical. One (1) is truthy, Zero (0) is falsey. An object of any kind (including functions, arrays, RegExp objects, etc.) is always truthy. The easiest way to determine if something is truthy is to determine that it’s not falsey.
+
+There are only **six falsey values** in JavaScript:
+undefined, null, NaN, 0 (+0 and -0), "" (empty string), and false, of course.
+
+**Note**: It is possible to explicitly wrap a primitive (string, number, null, undefined, boolean) in an object, which will make it truthy. For example, 0 (zero) is falsey, but new Number(0) is truthy. A scarier example is new Boolean(false) which is also truthy! Be careful. Only very rarely should you need to explicitly wrap primitives.
+
+# [Type Conversion](http://www.w3schools.com/js/js_type_conversion.asp)
+
+# [RegExp](http://www.w3schools.com/js/js_regexp.asp)
+[JavaScript RegExp Reference](http://www.w3schools.com/jsref/jsref_obj_regexp.asp)
+## RegExp expression method
+test() : searches a string for a pattern, and returns true or false, depending on the result.
+exec() : searches a string for a specified pattern, and returns the found text. If no match is found, it returns null.
+
+# [JavaScript Errors - Throw and Try to Catch](http://www.w3schools.com/js/js_errors.asp)
+* The **try** statement lets you test a block of code for errors.
+* The **catch** statement lets you handle the error.
+* The **throw** statement lets you create custom errors.
+* The **finally** statement lets you execute code, after try and catch, regardless of the result.
+
+The JavaScript statements try and catch come in pairs:
+    try {
+        Block of code to try
+    }
+    catch(err) {
+        Block of code to handle errors
+    }
+
+[example](http://www.w3schools.com/js/tryit.asp?filename=tryjs_try_catch)
+
+The throw statement allows you to create a custom error. If you use throw together with try and catch, you can control program flow and generate custom error messages. [example](http://www.w3schools.com/js/tryit.asp?filename=tryjs_throw_error)
+
+The finally statement lets you execute code, after try and catch, regardless of the result:
+    try {
+        Block of code to try
+    }
+    catch(err) {
+        Block of code to handle errors
+    } 
+    finally {
+        Block of code to be executed regardless of the try / catch result
+    }
+
+[example](http://www.w3schools.com/js/tryit.asp?filename=tryjs_finally_error)
+
+## Error object
+JavaScript has a built in error object that provides error information when an error occurs.
+
+The error object provides two useful properties: name and message.
+
+# [Debugging](http://www.w3schools.com/js/js_debugging.asp)
+
+# [Hoisting](http://www.w3schools.com/js/js_hoisting.asp)
+Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope (to the top of the current script or the current function). JavaScript only hoists declarations, not initializations.
+
+# [Strict Mode](http://www.w3schools.com/js/js_strict.asp)
+`"use strict";` Defines that JavaScript code should be executed in "strict mode".
+> The "use strict" directive is only recognized at the beginning of a script or a function.
+
+## Not Allowed in Strict Mode
+* Using a variable, without declaring it.
+* Using an object, without declaring it.
+* Deleting a variable (or object).
+* Deleting a function.
+* Duplicating a parameter name.
+* Octal numeric literals.
+* Escape characters.
+* Writing to a read-only property.
+* Writing to a get-only property.
+* Deleting an undeletable property.
+* Use the string "eval" as a variable.
+* Use the string "arguments" as a variable.
+* Use with statement.
+* Use eval() to create variables in the scope from which it was called.
+
+Future reserved keywords are not allowed in strict mode. These are:
+
+* implements
+* interface
+* let
+* package
+* private
+* protected
+* public
+* static
+* yield
+
+# [Coding Style Guide](http://www.w3schools.com/js/js_conventions.asp)
+
+# [Best Practice](http://www.w3schools.com/js/js_best_practices.asp)
+
+* Avoid Global Variables. Use local variables instead, and learn how to use closures.
+* Always Declare Local Variables. Local variables must be declared with the var keyword, otherwise they will become global variables.
+* Declarations on Top.
+* Initialize Variables.
+* Never Declare Number, String, or Boolean Objects. Declaring these types as objects, slows down execution speed, and produces nasty side effects.
+* Don't Use new Object(),
+1. *     Use {} instead of new Object()
+1. *     Use "" instead of new String()
+1. *     Use 0 instead of new Number()
+1. *     Use false instead of new Boolean()
+1. *     Use [] instead of new Array()
+1. *     Use /()/ instead of new RegExp()
+1. *     Use function (){} instead of new Function()
+* Beware of Automatic Type Conversions.
+* Use === Comparison.
+* Use Parameter Defaults.
+* End Your Switches with Defaults.
+* Avoid Using eval(). 
+The eval() function is used to run text as code. In almost all cases, it should not be necessary to use it.
+Because it allows arbitrary code to be run, it also represents a security problem.
+
+
 
 # Proper Random Functions
 1. This JavaScript function always returns a random number **between min (included) and max (excluded)**:
