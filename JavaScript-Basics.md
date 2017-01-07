@@ -1,3 +1,10 @@
+# JavaScript Basics
+[JavaScript and HTML DOM Reference](http://www.w3schools.com/jsref/default.asp)
+
+
+***
+
+
 # String Methods
 > All string methods return a new string. They don't modify the original string.
 
@@ -387,11 +394,52 @@ Using myNumber.MAX_VALUE, where myNumber is a variable, expression, or value, wi
     var x = 6;
     var y = x.MAX_VALUE;    // y becomes undefined
 
-### [JavaScript Number Reference](http://www.w3schools.com/jsref/jsref_obj_number.asp)
+##### [JavaScript Number Reference](http://www.w3schools.com/jsref/jsref_obj_number.asp)
 
+# Array Methods
+[JavaScript Array Reference](http://www.w3schools.com/jsref/jsref_obj_array.asp)
+
+* toString() : converts an array to a string of (comma separated) array values.
+
+* join() : joins all array elements into a string. It behaves just like toString(), but in addition you can specify the separator.
+
+* pop() : removes the last element from an array, and returns the value that was "popped out".
+
+* push() : adds a new element to an array (at the end) and returns the new array length.
+
+* shift() : removes the first array element and "shifts" all other elements to a lower index, returns the string that was "shifted out".
+
+* unshift() : adds a new element to an array (at the beginning), and "unshifts" older elements, and returns the new array length.
+
+* splice() : can be used to [add new items to an array](http://www.w3schools.com/js/tryit.asp?filename=tryjs_array_splice), or [remove existing elements from array](http://www.w3schools.com/js/tryit.asp?filename=tryjs_array_remove). 
+
+* concat() : creates a new array by concatenating two or more arrays. eg: result = arr1.concat(arr2, arr3,...).
+
+* slice() : slices out a piece of an array into a new array. It does not remove any elements from the source array. eg.: result = arr.slice(n); result is arr[n:arr.length-1].
+
+* toString() : returns an array as a comma separated string. JavaScript automatically converts an array to a string when a primitive value is expected. eg.: you will get same result if do console.log(arr.toString()) and console.log(arr).
+
+* sort() : sorts an array alphabetically. Note: sorts values as **strings**. [Example](http://www.w3schools.com/js/tryit.asp?filename=tryjs_array_sort_alpha). **Note: compare function**.
+
+* reverse() : reverses the sequence of elements in an array. eg.: ["Banana", "Orange", "Apple", "Mango"].reverse() -> ["Mango", "Apple", "Orange", "Banana"].
+
+
+
+# Proper Random Functions
+1. This JavaScript function always returns a random number **between min (included) and max (excluded)**:
+
+    function getRndInteger(min, max) {
+        return Math.floor(Math.random() * (max - min) ) + min;
+    }
+
+2. This JavaScript function always returns a random number **between min and max (both included)**:
+
+    function getRndInteger(min, max) {
+        return Math.floor(Math.random() * (max - min + 1) ) + min;
+    }
 
 
 
 ***
 # Credit
-Thanks for [W3School](http://www.w3schools.com/js/js_string_methods.asp).
+Thanks for [W3School](http://www.w3schools.com/js/default.asp).
