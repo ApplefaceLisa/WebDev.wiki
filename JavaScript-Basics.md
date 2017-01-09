@@ -546,8 +546,6 @@ in other words:
 The eval() function is used to run text as code. In almost all cases, it should not be necessary to use it.
 Because it allows arbitrary code to be run, it also represents a security problem.
 
-
-
 # Proper Random Functions
 1. This JavaScript function always returns a random number **between min (included) and max (excluded)**:
 
@@ -560,6 +558,15 @@ Because it allows arbitrary code to be run, it also represents a security proble
     function getRndInteger(min, max) {
         return Math.floor(Math.random() * (max - min + 1) ) + min;
     }
+
+# [Performance](http://www.w3schools.com/js/js_performance.asp)
+How to speed up your JavaScript code.
+* Reduce Activity in Loops
+* Reduce DOM Access
+* Reduce DOM Size
+* Avoid Unnecessary Variables
+* Delay JavaScript Loading
+* Avoid Using **with**
 
 
 
